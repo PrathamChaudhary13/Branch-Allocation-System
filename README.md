@@ -47,5 +47,5 @@ branch-allocation-system/
 6. Allocation continues until all students are processed.
 
 ---
-Tanish Solanki
-GitHub: https://github.com/Tanish-Solanki
+Pratham Chaudhary
+GitHub: https://github.com/PrathamChaudhary13
